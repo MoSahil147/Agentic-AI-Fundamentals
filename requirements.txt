@@ -1,0 +1,12 @@
+python-dotenv
+gradio
+pypdf
+ipykernel
+
+# API Clients (using LangChain API key)
+langchain
+langchain-community
+langchain-core
+langchain-openai  # only if you also want OpenAI models support
+##lagchain-llm
+langchain-mistralai
